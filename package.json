@@ -19,19 +19,19 @@
   "homepage": "https://github.com/tefanhhh/helpers.js#readme",
   "devDependencies": {
     "@babel/cli": "^7.24.5",
-    "@babel/core": "^7.24.5"
+    "@babel/core": "^7.29.21"
   },
   "directories": {
     "lib": "lib"
   },
   "dependencies": {
-    "brace-expansion": "^1.1.11",
+    "brace-expansion": "^1.1.22",
     "ansi-styles": "^3.2.1",
     "balanced-match": "^1.0.2",
     "binary-extensions": "^2.3.0",
-    "braces": "^3.0.2",
+    "braces": "^3.0.3",
     "caniuse-lite": "^1.0.30001618",
-    "browserslist": "^4.23.0",
+    "browserslist": "^4.30.0",
     "chokidar": "^3.6.0",
     "chalk": "^2.4.2",
     "color-convert": "^1.9.3",
@@ -66,7 +66,7 @@
     "path-is-absolute": "^1.0.1",
     "node-releases": "^2.0.14",
     "once": "^1.4.0",
-    "picomatch": "^2.3.1",
+    "picomatch": "^4.0.7",
     "is-binary-path": "^2.1.0",
     "normalize-path": "^3.0.0",
     "picocolors": "^1.0.1",
@@ -80,7 +80,7 @@
     "update-browserslist-db": "^1.0.16",
     "supports-color": "^5.5.0",
     "yallist": "^3.1.1",
-    "minimatch": "^3.1.2",
+    "minimatch": "^3.1.5",
     "wrappy": "^1.0.2"
   }
 }
